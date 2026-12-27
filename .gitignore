@@ -1,0 +1,24 @@
+# Secrets — never commit a real key
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local run output
+report.md
+reports/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
